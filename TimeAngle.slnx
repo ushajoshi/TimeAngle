@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="TimeAngle/TimeAngle.csproj" />
+  <Project Path="TimeAngleUnitTest/TimeAngleUnitTest.csproj" Id="a7d399d4-7e80-4123-9f39-35bd96539da1" />
+</Solution>
